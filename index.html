@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="EdiTurko - Independent mobile game developer and creator of BLOCK NOVA.">
+<meta name="theme-color" content="#060A14">
+<title>EdiTurko | Independent Game Developer</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #060a14;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    max-width: 1200px;
+    margin: auto;
+    padding: 24px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.gold {
+    color: #ffc107;
+}
+
+nav a {
+    color: #aeb8ce;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffc107;
+}
+
+.hero {
+    padding: 90px 6%;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at center,
+        #192449 0%,
+        #0b1022 45%,
+        #060a14 80%
+    );
+}
+
+.eyebrow {
+    color: #ffc107;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.game-icon {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 20px;
+    width: 140px;
+    height: 140px;
+    background: #10172d;
+    border: 2px solid #dca522;
+    border-radius: 32px;
+    margin: 0 auto 30px;
+    box-shadow: 0 0 50px #ffc10720;
+}
+
+.tile {
+    border-radius: 12px;
+    box-shadow: inset 0 3px 5px #ffffff40;
+}
+
+.blue { background: #00b7ed; }
+.yellow { background: #ffbf00; }
+.pink { background: #ff397b; }
+
+.star {
+    color: #ffc107;
+    font-size: 44px;
+    line-height: 48px;
+}
+
+h1 {
+    font-size: clamp(42px, 9vw, 88px);
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+.tagline {
+    color: #aeb8ce;
+    font-size: 19px;
+    margin: 20px auto;
+    max-width: 650px;
+}
+
+.status {
+    display: inline-block;
+    border: 1px solid #34415e;
+    border-radius: 30px;
+    padding: 9px 22px;
+    color: #ffc107;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.features {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 24px;
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #101729;
+    border: 1px solid #26334c;
+    border-radius: 18px;
+    padding: 30px;
+}
+
+.card h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+    color: #ffc107;
+}
+
+.card p {
+    color: #aeb8ce;
+    font-size: 15px;
+}
+
+.about {
+    max-width: 800px;
+    padding: 50px 24px 80px;
+    margin: auto;
+    text-align: center;
+}
+
+.about p {
+    color: #aeb8ce;
+    margin-top: 20px;
+}
+
+footer {
+    border-top: 1px solid #26334c;
+    padding: 35px 20px;
+    text-align: center;
+    color: #8d99b1;
+    font-size: 13px;
+}
+
+footer a {
+    color: #ffc107;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer p {
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        Edi<span class="gold">Turko</span>
+    </div>
+
+    <nav>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="privacy.html">Privacy</a>
+    </nav>
+</header>
+
+<section class="hero" id="games">
+
+    <div class="eyebrow">
+        INDEPENDENT GAME DEVELOPER
+    </div>
+
+    <div class="game-icon" aria-hidden="true">
+        <div class="tile blue"></div>
+        <div class="tile yellow"></div>
+        <div class="tile pink"></div>
+        <div class="star">✦</div>
+    </div>
+
+    <h1>BLOCK <span class="gold">NOVA</span></h1>
+
+    <p class="tagline">
+        Discover a new adventure with every move.
+        A cosmic block puzzle experience.
+    </p>
+
+    <div class="status">
+        Currently in development and testing
+    </div>
+
+</section>
+
+<section class="features">
+
+    <article class="card">
+        <h2>1000 Adventure Levels</h2>
+        <p>Explore a cosmic journey and unlock new puzzle challenges.</p>
+    </article>
+
+    <article class="card">
+        <h2>Classic Mode</h2>
+        <p>Place geometric blocks and challenge your high score.</p>
+    </article>
+
+    <article class="card">
+        <h2>Daily Challenges</h2>
+        <p>Complete daily objectives and earn in-game rewards.</p>
+    </article>
+
+    <article class="card">
+        <h2>Offline Gameplay</h2>
+        <p>Enjoy core puzzle gameplay without an internet connection.</p>
+    </article>
+
+</section>
+
+<section class="about" id="about">
+    <h2>About EdiTurko</h2>
+    <p>
+        EdiTurko is an independent mobile game
+        developer focused on creating enjoyable,
+        accessible and engaging gaming experiences.
+    </p>
+</section>
+
+<footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="#about">About EdiTurko</a>
+
+    <p>
+        &copy; 2026 EdiTurko. All rights reserved.
+    </p>
+</footer>
+
+</body>
+</html>
